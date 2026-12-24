@@ -23,6 +23,7 @@
 - 💬 Ask me about **Solidity, Move, Web3, dApps and blockchain architecture**
 - 📫 How to reach me **Discord: TheRealMagyar**
 - ⚡ Fun fact **I've been programming since I was 10.**
+- 🐍 My old github btw: https://github.com/minefactory69
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
